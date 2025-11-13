@@ -1,0 +1,9 @@
+# Core cryptography libraries
+cryptography>=41.0.0
+
+# Additional cryptographic algorithms
+blake3>=0.4.0
+pycryptodome>=3.19.0
+
+# Utilities
+tabulate>=0.9.0
